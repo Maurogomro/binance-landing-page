@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Abre tu cuenta en Binance — Guía gratuita</title>
+  <meta name="description" content="Regístrate con mi link y recibe la guía '5 errores que te cuestan dinero al empezar' + checklist paso a paso para depositar y hacer tu primer trade seguro.">
+  <meta name="robots" content="index,follow">
+  <style>
+    :root{--accent:#1e88e5;--dark:#0f1724;--muted:#6b7280;--bg:#f7fafc}
+    *{box-sizing:border-box}
+    body{font-family:Inter,system-ui,Segoe UI,Helvetica,Arial;line-height:1.5;background:var(--bg);color:var(--dark);margin:0}
+    .container{max-width:980px;margin:28px auto;padding:20px}
+    header.hero{background:white;border-radius:12px;padding:28px;box-shadow:0 6px 20px rgba(15,23,36,0.06);display:flex;gap:20px;align-items:center}
+    .hero-left{flex:1}
+    h1{font-size:24px;margin:0 0 10px}
+    p.lead{margin:0 0 16px;color:var(--muted)}
+    .bullets{display:flex;gap:10px;margin-bottom:18px;flex-wrap:wrap}
+    .bullet{background:#f1f5f9;padding:8px 12px;border-radius:8px;font-size:14px;color:var(--muted)}
+    .cta{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+    .btn{background:var(--accent);color:white;padding:12px 16px;border-radius:10px;text-decoration:none;border:none;cursor:pointer}
+    .btn.secondary{background:transparent;border:1px solid #e6eefc;color:var(--accent)}
+    form.card{background:#ffffff;padding:18px;border-radius:10px;box-shadow:0 4px 14px rgba(15,23,36,0.04);width:320px}
+    label{display:block;font-size:13px;color:var(--muted);margin-bottom:6px}
+    input[type="email"]{width:100%;padding:10px;border-radius:8px;border:1px solid #e6eefc;margin-bottom:10px}
+    small.muted{font-size:13px;color:var(--muted)}
+    section.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:24px}
+    .card-what{background:white;padding:16px;border-radius:10px}
+    .faq{margin-top:22px;background:white;padding:16px;border-radius:10px}
+    footer{margin-top:22px;text-align:center;color:var(--muted);font-size:13px}
+    .disclaimer{font-size:12px;color:#9ca3af;margin-top:10px}
+    .hidden{display:none}
+    @media (max-width:720px){header.hero{flex-direction:column;align-items:stretch}.container{margin:12px;padding:14px}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <div class="hero-left">
+        <h1>Abre tu cuenta en Binance sin errores — guía gratis y checklist</h1>
+        <p class="lead">Regístrate con mi link y recibe la guía <strong>“Los 5 errores que te cuestan dinero al empezar”</strong> + checklist y video paso a paso para completar KYC y hacer tu primer depósito.</p>
+        <div class="bullets">
+          <div class="bullet">Guía práctica en 5 minutos</div>
+          <div class="bullet">Video + checklist descargable</div>
+          <div class="bullet">Emails con trucos para reducir fees</div>
+        </div>
+        <div class="cta">
+          <a class="btn" id="cta-hero" href="#form">Abrir cuenta y recibir guía ahora</a>
+          <button class="btn secondary" id="cta-audit">Ver mini-auditoría gratis</button>
+        </div>
+      </div>
+
+      <form class="card" id="lead-form">
+        <label for="email">Tu mejor email</label>
+        <input id="email" name="email" type="email" placeholder="tucorreo@ejemplo.com" required>
+        <!-- Hidden inputs: replace values server-side or via JS -->
+        <input type="hidden" name="affiliate_link" id="affiliate_link" value="REEMPLAZAR_CON_TU_LINK_AFILIADO">
+        <input type="hidden" name="utm_source" value="landing">
+        <button class="btn" type="submit">Quiero la guía gratis</button>
+        <p class="disclaimer">Al registrarte aceptas recibir emails. Este link es de afiliado; puedo recibir una comisión. No es asesoría financiera.</p>
+      </form>
+    </header>
+
+    <section class="cards" aria-label="Qué recibes">
+      <div class="card-what">
+        <h3>Guía PDF</h3>
+        <p class="muted">"Los 5 errores al empezar en Binance" — pasos concretos para evitar pérdidas y errores comunes.</p>
+      </div>
+      <div class="card-what">
+        <h3>Checklist + video</h3>
+        <p class="muted">Checklist descargable y un video breve (3–5 min) con la demo del proceso de KYC y depósito.</p>
+      </div>
+      <div class="card-what">
+        <h3>Serie de emails</h3>
+        <p class="muted">Secuencia de acompañamiento para convertir tu registro en una cuenta activa y con menos riesgo.</p>
+      </div>
+    </section>
+
+    <section class="faq">
+      <h3>Preguntas frecuentes</h3>
+      <p><strong>¿Necesito pagar para recibir la guía?</strong> No — la guía es gratuita. Para que me correspondan comisiones debes registrarte usando el link y completar el proceso en la plataforma.</p>
+      <p><strong>¿Prometes ganancias?</strong> No. Las criptomonedas son volátiles. Esta guía es educativa y no constituye asesoramiento financiero.</p>
+      <p><strong>¿Qué datos piden para la guía?</strong> Solo tu email. Nunca solicitaremos claves privadas ni información sensible.</p>
+    </section>
+
+    <footer>
+      <div>© <span id="year"></span> — Guía para empezar en Binance</div>
+      <div class="disclaimer">Este sitio contiene enlaces de afiliado. Si te registras con mi link, puedo recibir una comisión. Invierte solo lo que estés dispuesto a perder.</div>
+    </footer>
+
+    <!-- Thank you modal / section hidden by default -->
+    <div id="thankyou" class="hidden" role="status" aria-live="polite">
+      <h2>¡Ya casi está!</h2>
+      <p>Te envié la guía por email. Mientras tanto puedes abrir Binance con mi link:</p>
+      <p><a id="affiliate_cta" class="btn" href="#" target="_blank" rel="noopener">Abrir Binance ahora</a></p>
+      <p>Si no llega el email en 5 minutos revisa SPAM.</p>
+    </div>
+
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const form = document.getElementById('lead-form');
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      const email = document.getElementById('email').value.trim();
+      const affiliate = document.getElementById('affiliate_link').value;
+
+      if(!email) return alert('Ingresa tu email');
+
+      form.classList.add('hidden');
+      const thank = document.getElementById('thankyou');
+      thank.classList.remove('hidden');
+
+      const utm = 'utm_source=landing&utm_medium=email&utm_campaign=guia_binance';
+      const affiliateUrl = (affiliate && affiliate !== 'REEMPLAZAR_CON_TU_LINK_AFILIADO') ? (affiliate + (affiliate.includes('?') ? '&' + utm : '?' + utm)) : '#';
+      const affiliateBtn = document.getElementById('affiliate_cta');
+      affiliateBtn.href = affiliateUrl;
+    });
+
+    document.getElementById('cta-audit').addEventListener('click', function(){
+      alert('Mini-auditoría: manda captura de tu perfil o escribe tu objetivo; recibirás 1 tip gratis por email.');
+    });
+  </script>
+</body>
+</html>
+
+<!--
+=============================================
+DEPLOY EN GITHUB PAGES — INSTRUCCIONES RÁPIDAS
+=============================================
+1. Crea un repositorio nuevo en GitHub, por ejemplo "binance-landing".
+2. Sube este archivo como "index.html" a la raíz del repo.
+3. Entra a Settings > Pages > Source y selecciona la rama "main" y carpeta "/root".
+4. Guarda y espera 1–2 minutos.
+5. Tu landing estará disponible en: https://TUUSUARIO.github.io/binance-landing/
+
+Recuerda: reemplaza el valor de "REEMPLAZAR_CON_TU_LINK_AFILIADO" con tu link real.
+=============================================
+-->
